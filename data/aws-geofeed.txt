@@ -1,4 +1,4 @@
-# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-04T12:59:14+00:00
+# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-04T14:56:26+00:00
 # Self-published geofeed as defined in datatracker.ietf.org/doc/html/rfc8805
 # Data derived from https://ip-ranges.amazonaws.com/ip-ranges.json
 # Does not include locations from ip-ranges.json marked as 'GLOBAL'
@@ -7825,6 +7825,7 @@
 2600:1f2a:8000::/36,US,US-FL,Miami,
 2600:1f1a:8000::/36,US,US-FL,Miami,
 2600:f0fb:e900::/40,US,US-FL,Miami,
+2600:f0fb:c807::/48,US,US-FL,Miami,
 2600:1f11:4000::/36,US,US-FL,Miami,
 2600:1f21:4000::/36,US,US-FL,Miami,
 155.146.192.0/20,US,US-FL,Tampa,
@@ -7861,6 +7862,7 @@
 2600:f0fb:eb00::/40,US,US-IL,Chicago,
 2600:1f15:4000::/36,US,US-IL,Chicago,
 2600:1f6a:5400::/46,US,US-IL,Chicago,
+2600:f0fb:c808::/48,US,US-IL,Chicago,
 2600:1f1f:4000::/36,US,US-IL,Chicago,
 2600:1f6a:f400::/46,US,US-IL,Chicago,
 161.188.48.0/20,US,US-KS,Lenexa,
@@ -7897,6 +7899,7 @@
 161.178.128.0/18,US,US-NJ,Trenton,
 15.181.40.0/21,US,US-NJ,Trenton,
 2600:1f6a:9400::/46,US,US-NJ,Trenton,
+2600:f0fb:c809::/48,US,US-NJ,Trenton,
 2600:f0fb:e600::/40,US,US-NJ,Trenton,
 15.220.252.0/22,US,US-NV,Las Vegas,
 155.146.112.0/20,US,US-NV,Las Vegas,
@@ -10868,13 +10871,11 @@
 2600:f0f0:0:214::/62,US,US-VA,Ashburn,
 2620:107:3002::/64,US,US-VA,Ashburn,
 2600:1f25:8000::/36,US,US-VA,Ashburn,
-2600:f0fb:c807::/48,US,US-VA,Ashburn,
 2600:1f01:4804::/47,US,US-VA,Ashburn,
 2600:f0fb:c007::/48,US,US-VA,Ashburn,
 2600:f0f0:0:218::/62,US,US-VA,Ashburn,
 2600:1f01:493e::/47,US,US-VA,Ashburn,
 2600:1f2c:c000::/36,US,US-VA,Ashburn,
-2600:f0fb:c808::/48,US,US-VA,Ashburn,
 2600:1f01:4900:200::/56,US,US-VA,Ashburn,
 2600:1f6a:9800::/46,US,US-VA,Ashburn,
 2620:107:4000:9009::/64,US,US-VA,Ashburn,
