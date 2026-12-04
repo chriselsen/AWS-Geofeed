@@ -1,4 +1,4 @@
-# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-03T22:32:31+00:00
+# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-04T00:29:35+00:00
 # Self-published geofeed as defined in datatracker.ietf.org/doc/html/rfc8805
 # Data derived from https://ip-ranges.amazonaws.com/ip-ranges.json
 # Does not include locations from ip-ranges.json marked as 'GLOBAL'
@@ -8674,6 +8674,7 @@
 52.94.152.189/32,US,US-OR,Boardman,
 69.107.10.136/29,US,US-OR,Boardman,
 160.1.0.0/16,US,US-OR,Boardman,
+16.21.104.0/22,US,US-OR,Boardman,
 15.221.148.0/23,US,US-OR,Boardman,
 3.32.0.0/16,US,US-OR,Boardman,
 52.93.246.218/31,US,US-OR,Boardman,
@@ -8797,6 +8798,7 @@
 198.41.105.0/24,US,US-OR,Boardman,
 35.71.116.0/24,US,US-OR,Boardman,
 15.193.136.0/22,US,US-OR,Boardman,
+16.21.100.0/22,US,US-OR,Boardman,
 104.255.57.178/32,US,US-OR,Boardman,
 35.34.97.0/24,US,US-OR,Boardman,
 150.222.196.0/24,US,US-OR,Boardman,
@@ -8858,6 +8860,7 @@
 16.147.0.0/16,US,US-OR,Boardman,
 52.94.152.188/32,US,US-OR,Boardman,
 52.94.152.192/32,US,US-OR,Boardman,
+16.21.108.0/22,US,US-OR,Boardman,
 52.94.152.194/32,US,US-OR,Boardman,
 52.144.197.128/26,US,US-OR,Boardman,
 173.83.204.0/23,US,US-OR,Boardman,
@@ -8873,6 +8876,7 @@
 35.155.0.0/16,US,US-OR,Boardman,
 54.239.2.0/23,US,US-OR,Boardman,
 3.4.12.42/32,US,US-OR,Boardman,
+16.21.96.0/22,US,US-OR,Boardman,
 104.153.113.0/24,US,US-OR,Boardman,
 54.239.0.32/28,US,US-OR,Boardman,
 52.10.0.0/15,US,US-OR,Boardman,
