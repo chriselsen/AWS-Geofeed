@@ -1,4 +1,4 @@
-# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-07T06:27:20+00:00
+# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-07T08:26:27+00:00
 # Self-published geofeed as defined in datatracker.ietf.org/doc/html/rfc8805
 # Data derived from https://ip-ranges.amazonaws.com/ip-ranges.json
 # Does not include locations from ip-ranges.json marked as 'GLOBAL'
@@ -7862,6 +7862,7 @@
 15.181.32.0/21,US,US-IL,Chicago,
 96.0.92.0/23,US,US-IL,Chicago,
 2600:1f25:4000::/36,US,US-IL,Chicago,
+2600:f0fb:c00a::/48,US,US-IL,Chicago,
 2600:f0f3:f010:3800::/56,US,US-IL,Chicago,
 2600:f0fb:eb00::/40,US,US-IL,Chicago,
 2600:1f15:4000::/36,US,US-IL,Chicago,
@@ -10723,7 +10724,6 @@
 2600:1f01:4946::/47,US,US-VA,Ashburn,
 2600:1f18::/33,US,US-VA,Ashburn,
 2600:1fea:8000::/39,US,US-VA,Ashburn,
-2600:f0fb:c00a::/48,US,US-VA,Ashburn,
 2620:107:4000:8004::/64,US,US-VA,Ashburn,
 2620:107:4000:4::/64,US,US-VA,Ashburn,
 2600:f0f0:5519::/48,US,US-VA,Ashburn,
