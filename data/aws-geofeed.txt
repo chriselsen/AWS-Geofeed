@@ -1,4 +1,4 @@
-# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-07T11:56:18+00:00
+# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-07T13:27:26+00:00
 # Self-published geofeed as defined in datatracker.ietf.org/doc/html/rfc8805
 # Data derived from https://ip-ranges.amazonaws.com/ip-ranges.json
 # Does not include locations from ip-ranges.json marked as 'GLOBAL'
@@ -1092,6 +1092,7 @@
 15.190.48.0/20,CA,CA-AB,Calgary,
 99.151.168.0/21,CA,CA-AB,Calgary,
 16.174.0.0/16,CA,CA-AB,Calgary,
+16.174.214.0/23,CA,CA-AB,Calgary,
 16.174.54.0/23,CA,CA-AB,Calgary,
 40.176.101.0/26,CA,CA-AB,Calgary,
 40.176.82.0/24,CA,CA-AB,Calgary,
@@ -3694,6 +3695,7 @@
 99.78.228.0/22,ID,ID-JK,Jakarta,
 64.66.153.0/24,ID,ID-JK,Jakarta,
 65.4.0.0/16,ID,ID-JK,Jakarta,
+1.178.86.0/24,ID,ID-JK,Jakarta,
 54.239.1.144/28,ID,ID-JK,Jakarta,
 15.232.0.0/16,ID,ID-JK,Jakarta,
 16.79.0.0/16,ID,ID-JK,Jakarta,
