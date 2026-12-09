@@ -1,4 +1,4 @@
-# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-09T12:00:42+00:00
+# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-09T16:00:05+00:00
 # Self-published geofeed as defined in datatracker.ietf.org/doc/html/rfc8805
 # Data derived from https://ip-ranges.amazonaws.com/ip-ranges.json
 # Does not include locations from ip-ranges.json marked as 'GLOBAL'
@@ -9599,6 +9599,7 @@
 15.248.198.0/24,US,US-TX,Dallas,
 96.0.96.0/22,US,US-TX,Dallas,
 155.146.96.0/20,US,US-TX,Dallas,
+15.248.167.24/31,US,US-TX,Dallas,
 15.248.167.22/32,US,US-TX,Dallas,
 1.179.103.0/24,US,US-TX,Dallas,
 15.181.240.0/24,US,US-TX,Dallas,
