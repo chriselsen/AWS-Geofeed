@@ -1,4 +1,4 @@
-# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-10T20:57:49+00:00
+# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-10T22:58:09+00:00
 # Self-published geofeed as defined in datatracker.ietf.org/doc/html/rfc8805
 # Data derived from https://ip-ranges.amazonaws.com/ip-ranges.json
 # Does not include locations from ip-ranges.json marked as 'GLOBAL'
@@ -3698,7 +3698,6 @@
 99.78.228.0/22,ID,ID-JK,Jakarta,
 64.66.153.0/24,ID,ID-JK,Jakarta,
 65.4.0.0/16,ID,ID-JK,Jakarta,
-1.178.86.0/24,ID,ID-JK,Jakarta,
 54.239.1.144/28,ID,ID-JK,Jakarta,
 15.232.0.0/16,ID,ID-JK,Jakarta,
 16.79.0.0/16,ID,ID-JK,Jakarta,
@@ -4476,8 +4475,10 @@
 52.93.148.128/26,IN,IN-MH,Mumbai,
 52.93.127.131/32,IN,IN-MH,Mumbai,
 52.94.198.80/28,IN,IN-MH,Mumbai,
+15.248.200.68/32,IN,IN-MH,Mumbai,
 69.107.12.104/29,IN,IN-MH,Mumbai,
 150.222.123.0/24,IN,IN-MH,Mumbai,
+15.248.200.69/32,IN,IN-MH,Mumbai,
 54.239.0.208/28,IN,IN-MH,Mumbai,
 35.55.13.0/24,IN,IN-MH,Mumbai,
 52.93.126.244/32,IN,IN-MH,Mumbai,
@@ -4502,6 +4503,7 @@
 64.252.101.0/24,IN,IN-MH,Mumbai,
 3.2.116.0/24,IN,IN-MH,Mumbai,
 15.177.73.0/24,IN,IN-MH,Mumbai,
+15.248.200.71/32,IN,IN-MH,Mumbai,
 52.144.223.128/26,IN,IN-MH,Mumbai,
 15.230.1.0/24,IN,IN-MH,Mumbai,
 13.232.0.0/14,IN,IN-MH,Mumbai,
@@ -4540,6 +4542,7 @@
 15.230.70.128/26,IN,IN-MH,Mumbai,
 15.193.0.0/24,IN,IN-MH,Mumbai,
 52.66.0.0/16,IN,IN-MH,Mumbai,
+15.248.200.70/32,IN,IN-MH,Mumbai,
 3.4.12.20/32,IN,IN-MH,Mumbai,
 35.50.232.0/24,IN,IN-MH,Mumbai,
 104.255.59.91/32,IN,IN-MH,Mumbai,
