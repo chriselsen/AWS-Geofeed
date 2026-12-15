@@ -1,4 +1,4 @@
-# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-14T23:58:57+00:00
+# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-15T02:01:41+00:00
 # Self-published geofeed as defined in datatracker.ietf.org/doc/html/rfc8805
 # Data derived from https://ip-ranges.amazonaws.com/ip-ranges.json
 # Does not include locations from ip-ranges.json marked as 'GLOBAL'
@@ -6817,6 +6817,7 @@
 47.129.90.0/24,SG,SG-01,Singapore,
 47.130.7.128/25,SG,SG-01,Singapore,
 47.131.230.0/23,SG,SG-01,Singapore,
+56.10.210.0/23,SG,SG-01,Singapore,
 54.251.31.128/26,SG,SG-01,Singapore,
 54.255.254.192/26,SG,SG-01,Singapore,
 13.213.20.144/28,SG,SG-01,Singapore,
