@@ -1,4 +1,4 @@
-# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-16T03:28:16+00:00
+# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-16T05:32:21+00:00
 # Self-published geofeed as defined in datatracker.ietf.org/doc/html/rfc8805
 # Data derived from https://ip-ranges.amazonaws.com/ip-ranges.json
 # Does not include locations from ip-ranges.json marked as 'GLOBAL'
@@ -3704,6 +3704,7 @@
 99.78.228.0/22,ID,ID-JK,Jakarta,
 64.66.153.0/24,ID,ID-JK,Jakarta,
 65.4.0.0/16,ID,ID-JK,Jakarta,
+1.178.86.0/24,ID,ID-JK,Jakarta,
 54.239.1.144/28,ID,ID-JK,Jakarta,
 15.232.0.0/16,ID,ID-JK,Jakarta,
 16.79.0.0/16,ID,ID-JK,Jakarta,
@@ -3832,6 +3833,7 @@
 52.93.96.0/24,IE,IE-D,Dublin,
 52.144.210.0/26,IE,IE-D,Dublin,
 3.4.13.32/28,IE,IE-D,Dublin,
+3.33.4.0/24,IE,IE-D,Dublin,
 35.50.197.0/24,IE,IE-D,Dublin,
 54.239.114.128/26,IE,IE-D,Dublin,
 54.229.0.0/16,IE,IE-D,Dublin,
@@ -4294,6 +4296,7 @@
 2600:f0f3:f010:1300::/56,IE,IE-D,Dublin,
 2a05:d038:8000::/40,IE,IE-D,Dublin,
 2a05:d05a:8000::/40,IE,IE-D,Dublin,
+2600:1f01:4956::/47,IE,IE-D,Dublin,
 2600:f0f2:7015::/48,IE,IE-D,Dublin,
 2a05:d068:8000::/40,IE,IE-D,Dublin,
 2600:f0f0:c136::/48,IE,IE-D,Dublin,
