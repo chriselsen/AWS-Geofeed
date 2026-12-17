@@ -1,4 +1,4 @@
-# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-17T11:57:59+00:00
+# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-17T17:29:01+00:00
 # Self-published geofeed as defined in datatracker.ietf.org/doc/html/rfc8805
 # Data derived from https://ip-ranges.amazonaws.com/ip-ranges.json
 # Does not include locations from ip-ranges.json marked as 'GLOBAL'
@@ -3707,6 +3707,7 @@
 99.78.228.0/22,ID,ID-JK,Jakarta,
 64.66.153.0/24,ID,ID-JK,Jakarta,
 65.4.0.0/16,ID,ID-JK,Jakarta,
+1.178.86.0/24,ID,ID-JK,Jakarta,
 54.239.1.144/28,ID,ID-JK,Jakarta,
 15.232.0.0/16,ID,ID-JK,Jakarta,
 16.79.0.0/16,ID,ID-JK,Jakarta,
@@ -8292,7 +8293,6 @@
 15.230.39.90/31,US,US-OH,Columbus,
 52.219.228.0/22,US,US-OH,Columbus,
 15.230.39.178/31,US,US-OH,Columbus,
-103.14.4.0/23,US,US-OH,Columbus,
 52.93.199.94/32,US,US-OH,Columbus,
 16.15.144.0/22,US,US-OH,Columbus,
 40.235.192.0/18,US,US-OH,Columbus,
@@ -10465,6 +10465,7 @@
 32.201.88.0/23,US,US-VA,Ashburn,
 32.202.236.0/23,US,US-VA,Ashburn,
 32.203.32.0/23,US,US-VA,Ashburn,
+32.203.36.0/23,US,US-VA,Ashburn,
 44.199.180.0/23,US,US-VA,Ashburn,
 44.199.222.128/26,US,US-VA,Ashburn,
 44.202.79.128/25,US,US-VA,Ashburn,
