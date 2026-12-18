@@ -1,4 +1,4 @@
-# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-18T18:57:46+00:00
+# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-18T20:57:29+00:00
 # Self-published geofeed as defined in datatracker.ietf.org/doc/html/rfc8805
 # Data derived from https://ip-ranges.amazonaws.com/ip-ranges.json
 # Does not include locations from ip-ranges.json marked as 'GLOBAL'
@@ -1987,6 +1987,7 @@
 2001:3fc3:2800::/40,DE,DE-BE,Berlin
 2001:3fc6:1::/48,DE,DE-BE,Berlin
 2001:3fc4:800::/40,DE,DE-BE,Berlin
+2001:3fc1:6000::/36,DE,DE-BE,Berlin
 2001:3fc7:5800::/40,DE,DE-BE,Berlin
 2001:3fc7:9800::/40,DE,DE-BE,Berlin
 2001:3fc7:f400::/40,DE,DE-BE,Berlin
@@ -4635,6 +4636,7 @@
 15.252.216.0/23,IN,IN-MH,Mumbai,
 15.252.46.0/23,IN,IN-MH,Mumbai,
 15.252.48.0/23,IN,IN-MH,Mumbai,
+16.4.204.0/23,IN,IN-MH,Mumbai,
 3.110.57.0/24,IN,IN-MH,Mumbai,
 3.110.71.0/26,IN,IN-MH,Mumbai,
 3.6.70.128/26,IN,IN-MH,Mumbai,
