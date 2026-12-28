@@ -1,4 +1,4 @@
-# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-27T22:59:34+00:00
+# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-28T18:27:31+00:00
 # Self-published geofeed as defined in datatracker.ietf.org/doc/html/rfc8805
 # Data derived from https://ip-ranges.amazonaws.com/ip-ranges.json
 # Does not include locations from ip-ranges.json marked as 'GLOBAL'
@@ -2254,6 +2254,7 @@
 15.230.15.84/31,DE,DE-HE,Frankfurt am Main,
 15.230.15.110/31,DE,DE-HE,Frankfurt am Main,
 15.230.131.0/24,DE,DE-HE,Frankfurt am Main,
+16.214.60.0/22,DE,DE-HE,Frankfurt am Main,
 52.94.248.112/28,DE,DE-HE,Frankfurt am Main,
 15.230.15.134/31,DE,DE-HE,Frankfurt am Main,
 52.219.218.0/24,DE,DE-HE,Frankfurt am Main,
@@ -2694,6 +2695,7 @@
 35.43.0.0/16,ES,ES-Z,Zaragoza,
 15.193.148.0/22,ES,ES-Z,Zaragoza,
 15.177.97.0/24,ES,ES-Z,Zaragoza,
+16.214.64.0/22,ES,ES-Z,Zaragoza,
 52.95.138.0/24,ES,ES-Z,Zaragoza,
 104.255.58.43/32,ES,ES-Z,Zaragoza,
 89.60.0.0/15,ES,ES-Z,Zaragoza,
@@ -10732,6 +10734,8 @@
 32.202.234.0/23,US,US-VA,Ashburn,
 32.203.38.0/23,US,US-VA,Ashburn,
 32.203.40.0/23,US,US-VA,Ashburn,
+32.203.44.0/23,US,US-VA,Ashburn,
+32.203.46.0/23,US,US-VA,Ashburn,
 18.206.107.24/29,US,US-VA,Ashburn,
 44.220.189.16/31,US,US-VA,Ashburn,
 44.220.189.20/30,US,US-VA,Ashburn,
