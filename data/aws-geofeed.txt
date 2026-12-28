@@ -1,4 +1,4 @@
-# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-28T18:27:31+00:00
+# AWS (AS16509) Geofeed, lastupdated (rfc3339): 2026-12-28T22:28:56+00:00
 # Self-published geofeed as defined in datatracker.ietf.org/doc/html/rfc8805
 # Data derived from https://ip-ranges.amazonaws.com/ip-ranges.json
 # Does not include locations from ip-ranges.json marked as 'GLOBAL'
@@ -1989,6 +1989,8 @@
 2001:3fc6:1::/48,DE,DE-BE,Berlin
 2001:3fc4:800::/40,DE,DE-BE,Berlin
 2001:3fc1:6000::/36,DE,DE-BE,Berlin
+2001:3fc7:f600::/40,DE,DE-BE,Berlin
+2001:3fc7:f200::/40,DE,DE-BE,Berlin
 2001:3fc7:5800::/40,DE,DE-BE,Berlin
 2001:3fc7:9800::/40,DE,DE-BE,Berlin
 2001:3fc7:f400::/40,DE,DE-BE,Berlin
